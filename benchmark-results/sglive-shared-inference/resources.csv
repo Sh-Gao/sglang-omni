@@ -1,0 +1,9 @@
+﻿run,mode,contrast,startup_s,baseline_mib,idle_mib,warm_mib,peak_mib,peak_extra_over_warm_mib,max_poll_gap_s
+1,off,speculate,34.054,200,20654,20868,22359,1491,0.427
+2,speculate,speculate,33.523,200,20654,20868,22339,1471,0.48
+3,speculate,speculate,33.523,200,20654,20868,22375,1507,0.468
+4,off,speculate,33.524,200,20654,20868,22215,1347,0.541
+5,off,draft,33.524,200,20654,20868,22235,1367,0.478
+6,draft,draft,33.523,200,20654,20868,22251,1383,0.621
+7,draft,draft,34.026,200,20654,20868,22251,1383,0.511
+8,off,draft,33.523,200,20654,20868,22251,1383,0.507
